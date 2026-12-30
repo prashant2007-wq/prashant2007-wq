@@ -29,11 +29,14 @@ jobs:
           plugin_languages: yes
           plugin_languages_limit: 6
           extras_css: |
+            :root {
+              --color-calendar-graph-day-bg: #161b22;
+              --color-calendar-graph-day-border: rgba(255, 255, 255, 0.05);
+            }
             svg {
               background-color: #0d1117;
               border: 1px solid #30363d;
               border-radius: 6px;
-              padding: 12px;
               color: #c9d1d9;
             }
             h1, h2, h3 {
