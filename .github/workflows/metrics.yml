@@ -33,6 +33,9 @@ jobs:
               --color-calendar-graph-day-bg: #161b22;
               --color-calendar-graph-day-border: rgba(255, 255, 255, 0.05);
             }
+            path[fill="#ebedf0"], rect[fill="#ebedf0"] {
+              fill: #161b22;
+            }
             svg {
               background-color: #0d1117;
               border: 1px solid #30363d;
