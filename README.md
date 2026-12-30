@@ -99,7 +99,7 @@ Tools:
 
 | Ecosystem | Contributions | Repositories |
 | :--- | :--- | :--- |
-| **Apache Software Foundation** | Merged PRs across core docs &amp; ecosystem sites | [`apache/airflow-site`](https://github.com/apache/airflow-site) • [`apache/opendal`](https://github.com/apache/opendal) • [`apache/beam`](https://github.com/apache/beam) • [`apache/shenyu-website`](https://github.com/apache/shenyu-website) |
+| **Apache Software Foundation** | Merged PRs across core docs &amp; ecosystem sites | [`apache/airflow-site`](https://github.com/apache/airflow-site) • [`apache/opendal`](https://github.com/apache/opendal) • [`apache/beam`](https://github.com/apache/beam) • [`apache/shenyu-website`](https://github.com/apache/shenyu-website) • [`apache/gravitino-mcp-gateway`](https://github.com/apache/gravitino-mcp-gateway)  |
 | **CNCF / Cloud-Native** | Active PRs improving UI error-handling &amp; notifications | [`meshery/meshery`](https://github.com/meshery/meshery) |
 | **OpenCode '25 &amp; '26 (IIITA)** | 20+ merged PRs across IIIT Allahabad OSS projects | [`opencodeiiita`](https://github.com/opencodeiiita) (`CP-Chronicles`, `PuppetMon`, `TheLastHand`, `DING`, `DisasterLens`, `lumen-browser`, ...) |
 | **Streaming &amp; Community** | Merged upstream contributions | [`owncast/owncast`](https://github.com/owncast/owncast) • [`Logara-AI`](https://github.com/Dharanish-AM/Logara-AI) • [`devtrack`](https://github.com/Priyanshu-byte-coder/devtrack) |
