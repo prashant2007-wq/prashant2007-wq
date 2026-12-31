@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="UrbanEats project card">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#F4EDE0" opacity="0.09"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.78" cy="0.45" r="0.45">
+      <stop offset="0" stop-color="#5FB3A1" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#5FB3A1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" rx="24" fill="#14213D"/>
+  <rect width="1280" height="720" rx="24" fill="url(#dots)"/>
+  <rect width="1280" height="720" rx="24" fill="url(#glow)"/>
+  <text x="64" y="96" font-family="ui-monospace, Menlo, monospace" font-size="20" font-weight="600" letter-spacing="3" fill="#FF6B5B">RESPONSIVE WEB × ORDER TRACKING</text>
+  <text x="64" y="182" font-family="Fraunces, Georgia, serif" font-size="76" font-weight="700" fill="#F4EDE0">UrbanEats<tspan fill="#FF6B5B">.</tspan></text>
+  <text x="64" y="236" font-family="Plus Jakarta Sans, -apple-system, sans-serif" font-size="26" fill="#A9B1C4">Food &amp; retail delivery platform with nearby</text>
+  <text x="64" y="272" font-family="Plus Jakarta Sans, -apple-system, sans-serif" font-size="26" fill="#A9B1C4">discovery, live tracking &amp; checkout validation.</text>
+
+  <rect x="64" y="340" width="260" height="92" rx="14" fill="#1B2A4A" stroke="#2E3D60"/>
+  <text x="88" y="374" font-family="ui-monospace, Menlo, monospace" font-size="15" fill="#A9B1C4">FRONTEND STACK</text>
+  <text x="88" y="414" font-family="Fraunces, Georgia, serif" font-size="34" font-weight="700" fill="#F4EDE0">React + JS</text>
+
+  <rect x="344" y="340" width="260" height="92" rx="14" fill="#1B2A4A" stroke="#2E3D60"/>
+  <text x="368" y="374" font-family="ui-monospace, Menlo, monospace" font-size="15" fill="#A9B1C4">ORDER TRACKING</text>
+  <text x="368" y="414" font-family="Fraunces, Georgia, serif" font-size="34" font-weight="700" fill="#5FB3A1">Real-Time</text>
+
+  <rect x="64" y="450" width="540" height="92" rx="14" fill="#1B2A4A" stroke="#2E3D60"/>
+  <text x="88" y="484" font-family="ui-monospace, Menlo, monospace" font-size="15" fill="#A9B1C4">QUALITY ASSURANCE</text>
+  <text x="88" y="524" font-family="Fraunces, Georgia, serif" font-size="32" font-weight="700" fill="#FF6B5B">End-to-End Checkout Validation</text>
+
+  <rect x="660" y="96" width="556" height="528" rx="18" fill="#1B2A4A" stroke="#2E3D60"/>
+  <text x="692" y="140" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#A9B1C4">LIVE ORDER LIFECYCLE</text>
+
+  <circle cx="750" cy="224" r="18" fill="#FF6B5B"/>
+  <text x="790" y="218" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="600" fill="#F4EDE0">1. Restaurant &amp; Retail Discovery</text>
+  <text x="790" y="242" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#A9B1C4">Nearby venues · Responsive layout</text>
+  <line x1="750" y1="242" x2="750" y2="306" stroke="#2E3D60" stroke-width="3"/>
+
+  <circle cx="750" cy="324" r="18" fill="#F2B84B"/>
+  <text x="790" y="318" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="600" fill="#F4EDE0">2. Validated Checkout Flow</text>
+  <text x="790" y="342" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#A9B1C4">Cart rules · Address &amp; payment checks</text>
+  <line x1="750" y1="342" x2="750" y2="406" stroke="#2E3D60" stroke-width="3"/>
+
+  <circle cx="750" cy="424" r="18" fill="#5FB3A1"/>
+  <text x="790" y="418" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="600" fill="#F4EDE0">3. Real-Time Order Tracking</text>
+  <text x="790" y="442" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#A9B1C4">Live status milestones to delivery</text>
+
+  <rect x="708" y="492" width="460" height="82" rx="12" fill="#14213D" stroke="#2E3D60"/>
+  <text x="938" y="538" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#F4EDE0">Live at urban-eats-kappa.vercel.app</text>
+
+  <text x="64" y="646" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#A9B1C4">github.com/prashant2007-wq/UrbanEats · urban-eats-kappa.vercel.app</text>
+</svg>

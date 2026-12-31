@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Swiggy project card">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#F4EDE0" opacity="0.09"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.78" cy="0.45" r="0.45">
+      <stop offset="0" stop-color="#F2B84B" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#F2B84B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" rx="24" fill="#14213D"/>
+  <rect width="1280" height="720" rx="24" fill="url(#dots)"/>
+  <rect width="1280" height="720" rx="24" fill="url(#glow)"/>
+  <text x="64" y="96" font-family="ui-monospace, Menlo, monospace" font-size="20" font-weight="600" letter-spacing="3" fill="#FF6B5B">TYPESCRIPT × FOOD DELIVERY WEB APP</text>
+  <text x="64" y="182" font-family="Fraunces, Georgia, serif" font-size="76" font-weight="700" fill="#F4EDE0">Swiggy<tspan fill="#FF6B5B">.</tspan></text>
+  <text x="64" y="236" font-family="Plus Jakarta Sans, -apple-system, sans-serif" font-size="26" fill="#A9B1C4">Restaurant discovery, menu browsing &amp;</text>
+  <text x="64" y="272" font-family="Plus Jakarta Sans, -apple-system, sans-serif" font-size="26" fill="#A9B1C4">type-safe cart &amp; checkout state management.</text>
+
+  <rect x="64" y="340" width="260" height="92" rx="14" fill="#1B2A4A" stroke="#2E3D60"/>
+  <text x="88" y="374" font-family="ui-monospace, Menlo, monospace" font-size="15" fill="#A9B1C4">LANGUAGE</text>
+  <text x="88" y="414" font-family="Fraunces, Georgia, serif" font-size="34" font-weight="700" fill="#F4EDE0">TypeScript</text>
+
+  <rect x="344" y="340" width="260" height="92" rx="14" fill="#1B2A4A" stroke="#2E3D60"/>
+  <text x="368" y="374" font-family="ui-monospace, Menlo, monospace" font-size="15" fill="#A9B1C4">DEPLOYMENT</text>
+  <text x="368" y="414" font-family="Fraunces, Georgia, serif" font-size="34" font-weight="700" fill="#FF6B5B">Vercel Live</text>
+
+  <rect x="64" y="450" width="540" height="92" rx="14" fill="#1B2A4A" stroke="#2E3D60"/>
+  <text x="88" y="484" font-family="ui-monospace, Menlo, monospace" font-size="15" fill="#A9B1C4">CORE EXPERIENCE</text>
+  <text x="88" y="524" font-family="Fraunces, Georgia, serif" font-size="32" font-weight="700" fill="#F2B84B">Discovery → Menu → Checkout</text>
+
+  <rect x="660" y="96" width="556" height="528" rx="18" fill="#1B2A4A" stroke="#2E3D60"/>
+  <text x="692" y="140" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#A9B1C4">CLIENT STATE &amp; ORDER FLOW</text>
+
+  <rect x="730" y="190" width="416" height="82" rx="12" fill="#14213D" stroke="#FF6B5B" stroke-width="2"/>
+  <text x="938" y="226" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="600" fill="#F4EDE0">Restaurant Feed &amp; Filters</text>
+  <text x="938" y="252" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#A9B1C4">Search · Cuisine · Rating Sort</text>
+
+  <line x1="938" y1="272" x2="938" y2="322" stroke="#F2B84B" stroke-width="2.5"/>
+
+  <rect x="730" y="322" width="416" height="82" rx="12" fill="#14213D" stroke="#F2B84B" stroke-width="2"/>
+  <text x="938" y="358" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="600" fill="#F4EDE0">Dynamic Menu &amp; Cart Store</text>
+  <text x="938" y="384" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#A9B1C4">Quantity Controls · Item Totals</text>
+
+  <line x1="938" y1="404" x2="938" y2="454" stroke="#5FB3A1" stroke-width="2.5"/>
+
+  <rect x="730" y="454" width="416" height="82" rx="12" fill="#14213D" stroke="#5FB3A1" stroke-width="2"/>
+  <text x="938" y="490" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="600" fill="#F4EDE0">Checkout &amp; Order Summary</text>
+  <text x="938" y="516" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#A9B1C4">Responsive UI · Vercel Edge</text>
+
+  <text x="64" y="646" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#A9B1C4">github.com/prashant2007-wq/swiggy · swiggy-eight-iota.vercel.app</text>
+</svg>

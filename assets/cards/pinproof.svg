@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="PinProof project card">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#F4EDE0" opacity="0.09"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.78" cy="0.45" r="0.45">
+      <stop offset="0" stop-color="#FF6B5B" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FF6B5B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" rx="24" fill="#14213D"/>
+  <rect width="1280" height="720" rx="24" fill="url(#dots)"/>
+  <rect width="1280" height="720" rx="24" fill="url(#glow)"/>
+  <text x="64" y="96" font-family="ui-monospace, Menlo, monospace" font-size="20" font-weight="600" letter-spacing="3" fill="#FF6B5B">HYPERLOCAL CARTOGRAPHY × DUE DILIGENCE</text>
+  <text x="64" y="182" font-family="Fraunces, Georgia, serif" font-size="76" font-weight="700" fill="#F4EDE0">PinProof<tspan fill="#FF6B5B">.</tspan></text>
+  <text x="64" y="236" font-family="Plus Jakarta Sans, -apple-system, sans-serif" font-size="26" fill="#A9B1C4">Street-level risk &amp; livability intelligence</text>
+  <text x="64" y="272" font-family="Plus Jakarta Sans, -apple-system, sans-serif" font-size="26" fill="#A9B1C4">using Leaflet, OSM &amp; 5 live public APIs.</text>
+
+  <rect x="64" y="340" width="260" height="92" rx="14" fill="#1B2A4A" stroke="#2E3D60"/>
+  <text x="88" y="374" font-family="ui-monospace, Menlo, monospace" font-size="15" fill="#A9B1C4">LIVE PUBLIC APIS</text>
+  <text x="88" y="414" font-family="Fraunces, Georgia, serif" font-size="36" font-weight="700" fill="#FF6B5B">5 Sources</text>
+
+  <rect x="344" y="340" width="260" height="92" rx="14" fill="#1B2A4A" stroke="#2E3D60"/>
+  <text x="368" y="374" font-family="ui-monospace, Menlo, monospace" font-size="15" fill="#A9B1C4">OVERPASS QUERIES</text>
+  <text x="368" y="414" font-family="Fraunces, Georgia, serif" font-size="36" font-weight="700" fill="#F2B84B">9 Categories</text>
+
+  <rect x="64" y="450" width="540" height="92" rx="14" fill="#1B2A4A" stroke="#2E3D60"/>
+  <text x="88" y="484" font-family="ui-monospace, Menlo, monospace" font-size="15" fill="#A9B1C4">DECISION ENGINE</text>
+  <text x="88" y="524" font-family="Fraunces, Georgia, serif" font-size="32" font-weight="700" fill="#F4EDE0">3-Pin Compare · 5-Yr INR Calc</text>
+
+  <rect x="660" y="96" width="556" height="528" rx="18" fill="#1B2A4A" stroke="#2E3D60"/>
+  <text x="692" y="140" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#A9B1C4">MULTI-API GEOSPATIAL PIPELINE</text>
+
+  <rect x="708" y="176" width="215" height="66" rx="10" fill="#14213D" stroke="#FF6B5B" stroke-width="2"/>
+  <text x="815" y="206" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="600" fill="#F4EDE0">OSM Nominatim</text>
+  <text x="815" y="228" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#A9B1C4">≤ 1 req/s + Cache</text>
+
+  <rect x="953" y="176" width="215" height="66" rx="10" fill="#14213D" stroke="#F2B84B" stroke-width="2"/>
+  <text x="1060" y="206" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="600" fill="#F4EDE0">Overpass API</text>
+  <text x="1060" y="228" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#A9B1C4">Transit, Schools, Water</text>
+
+  <rect x="708" y="268" width="215" height="66" rx="10" fill="#14213D" stroke="#5FB3A1" stroke-width="2"/>
+  <text x="815" y="298" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="600" fill="#F4EDE0">Open-Meteo DEM</text>
+  <text x="815" y="320" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#A9B1C4">Elevation &amp; Flood Risk</text>
+
+  <rect x="953" y="268" width="215" height="66" rx="10" fill="#14213D" stroke="#A89BD6" stroke-width="2"/>
+  <text x="1060" y="298" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="600" fill="#F4EDE0">CAMS Air Quality</text>
+  <text x="1060" y="320" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#A9B1C4">Weather + AQI Index</text>
+
+  <line x1="938" y1="334" x2="938" y2="394" stroke="#FF6B5B" stroke-width="2.5"/>
+
+  <rect x="708" y="394" width="460" height="162" rx="14" fill="#14213D" stroke="#FF6B5B" stroke-width="2"/>
+  <text x="938" y="438" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="30" font-weight="700" fill="#F4EDE0">Leaflet Interactive Map</text>
+  <text x="938" y="476" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="15" fill="#A9B1C4">Next.js 16 · TypeScript · Tailwind CSS v4</text>
+  <text x="938" y="514" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="15" fill="#5FB3A1">Session Caching · Street-Level Risk Score</text>
+
+  <text x="64" y="646" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#A9B1C4">github.com/prashant2007-wq/PinProof · pinproof-eta.vercel.app</text>
+</svg>
