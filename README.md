@@ -38,10 +38,12 @@ $$\theta^{\ast}_{\text{prashant}} = \arg\min_{\theta}\ \mathbb{E}_{x\sim\text{op
 ## Upstream contributions
 
 <!--UPSTREAM:START-->
-**35 merged · 11 in review · 38 repositories** <sub>(auto-updated daily)</sub>
+**34 merged · 13 in review · 38 repositories** <sub>(auto-updated daily)</sub>
 
 | | project | pull request | status | opened |
 |:-:|:--|:--|:--|:--|
+| <img src="https://github.com/accordproject.png?size=40" width="20" height="20" alt="accordproject"> | [accordproject/apap](https://github.com/accordproject/apap) <sub>★ 34</sub> | [fix(templates): base64-encode WASM logic scripts in extractTemplateForDatabase](https://github.com/accordproject/apap/pull/743) | 🟢&nbsp;in&nbsp;review | Dec 2026 |
+| <img src="https://github.com/apache.png?size=40" width="20" height="20" alt="apache"> | [apache/pulsar](https://github.com/apache/pulsar) <sub>★ 15.4k</sub> | [[fix][test] Isolate per-test mocks and drain event loop in AcknowledgementsGroupingTrackerTest](https://github.com/apache/pulsar/pull/30253) | 🟢&nbsp;in&nbsp;review | Dec 2026 |
 | <img src="https://github.com/apache.png?size=40" width="20" height="20" alt="apache"> | [apache/doris-mcp-server](https://github.com/apache/doris-mcp-server) <sub>★ 364</sub> | [docs(deploy): add Claude Code plugin and systemd service recipes](https://github.com/apache/doris-mcp-server/pull/270) | 🟢&nbsp;in&nbsp;review | Dec 2026 |
 | <img src="https://github.com/apache.png?size=40" width="20" height="20" alt="apache"> | [apache/gravitino](https://github.com/apache/gravitino) <sub>★ 3.5k</sub> | [[#15977] feat: Implement trusted data discovery and governance (#15972-#15976)](https://github.com/apache/gravitino/pull/16197) | 🟢&nbsp;in&nbsp;review | Dec 2026 |
 | <img src="https://github.com/apache.png?size=40" width="20" height="20" alt="apache"> | [apache/gravitino-mcp-gateway](https://github.com/apache/gravitino-mcp-gateway) <sub>★ 4</sub> | [[#87] feat(audit): Record the OAuth client of each call](https://github.com/apache/gravitino-mcp-gateway/pull/88) | 🟣&nbsp;merged | Dec 2026 |
@@ -50,8 +52,6 @@ $$\theta^{\ast}_{\text{prashant}} = \arg\min_{\theta}\ \mathbb{E}_{x\sim\text{op
 | <img src="https://github.com/meshery.png?size=40" width="20" height="20" alt="meshery"> | [meshery/meshery](https://github.com/meshery/meshery) <sub>★ 12.8k</sub> | [fix(ui): report PatternServiceFormCore submit errors via console.error and notify](https://github.com/meshery/meshery/pull/27032) | 🟢&nbsp;in&nbsp;review | Dec 2026 |
 | <img src="https://github.com/meshery.png?size=40" width="20" height="20" alt="meshery"> | [meshery/meshery](https://github.com/meshery/meshery) <sub>★ 12.8k</sub> | [fix(ui): log notification summary errors once per state via console.error](https://github.com/meshery/meshery/pull/27031) | 🟢&nbsp;in&nbsp;review | Dec 2026 |
 | <img src="https://github.com/meshery.png?size=40" width="20" height="20" alt="meshery"> | [meshery/meshery](https://github.com/meshery/meshery) <sub>★ 12.8k</sub> | [fix(ui): report catalog filter fetch errors with console.error and notify](https://github.com/meshery/meshery/pull/27028) | 🟢&nbsp;in&nbsp;review | Dec 2026 |
-| <img src="https://github.com/apache.png?size=40" width="20" height="20" alt="apache"> | [apache/pulsar](https://github.com/apache/pulsar) <sub>★ 15.4k</sub> | [[fix][client] Recheck consumer epoch before enqueueing a message](https://github.com/apache/pulsar/pull/29373) | 🟢&nbsp;in&nbsp;review | Dec 2026 |
-| <img src="https://github.com/apache.png?size=40" width="20" height="20" alt="apache"> | [apache/maka](https://github.com/apache/maka) <sub>★ 6.2k</sub> | [fix(session-import): handle Codex exec notify() outputs](https://github.com/apache/maka/pull/8757) | 🟢&nbsp;in&nbsp;review | Dec 2026 |
 <!--UPSTREAM:END-->
 
 ## Flagship projects
@@ -146,11 +146,11 @@ Responsive food and retail delivery web app with nearby restaurant discovery, **
 <!--RECENT:START-->
 | repo | what | lang | pushed |
 |:--|:--|:--|:--|
-| [**personal-tracker**](https://github.com/prashant2007-wq/personal-tracker) |  | `JavaScript` | today |
-| [**Blinq**](https://github.com/prashant2007-wq/Blinq) | Privacy-first real-time messaging, voice notes & HD WebRTC calling (Next.js 15, Redis,… | `TypeScript` | 2 days ago |
-| [**PinProof**](https://github.com/prashant2007-wq/PinProof) | Hyperlocal neighbourhood due-diligence platform with 5 live public APIs & interactive c… | `TypeScript` | 4 days ago |
-| [**orchh**](https://github.com/prashant2007-wq/orchh) |  | `Python` | 17 days ago |
-| [**Orchestrate**](https://github.com/prashant2007-wq/Orchestrate) |  | `` | 17 days ago |
+| [**personal-tracker**](https://github.com/prashant2007-wq/personal-tracker) |  | `JavaScript` | yesterday |
+| [**Blinq**](https://github.com/prashant2007-wq/Blinq) | Privacy-first real-time messaging, voice notes & HD WebRTC calling (Next.js 15, Redis,… | `TypeScript` | 3 days ago |
+| [**PinProof**](https://github.com/prashant2007-wq/PinProof) | Hyperlocal neighbourhood due-diligence platform with 5 live public APIs & interactive c… | `TypeScript` | 5 days ago |
+| [**orchh**](https://github.com/prashant2007-wq/orchh) |  | `Python` | 18 days ago |
+| [**Orchestrate**](https://github.com/prashant2007-wq/Orchestrate) |  | `` | 18 days ago |
 <!--RECENT:END-->
 
 ## Contribution skyline
