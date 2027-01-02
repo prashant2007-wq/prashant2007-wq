@@ -3,7 +3,7 @@
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
     <img alt="Prashant S. Bisht: open source × full-stack & AI/ML. I build distributed web apps, WebRTC systems & AI tools" src="assets/header-light.svg" width="100%">
   </picture>
-</a>
+</a> 
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2600&pause=1100&color=FF6B5B&center=true&vCenter=true&width=760&height=34&lines=%3E%3E%3E+read+the+source%2C+file+the+issue%2C+send+the+fix;%3E%3E%3E+shipping+upstream%3A+Apache%2C+Meshery%2C+Accord+Project;%3E%3E%3E+privacy-first+WebRTC+comms+%26+hyperlocal+cartography;%3E%3E%3E+B.Tech+CSE+(AI+%26+ML)+%40+Rishihood+University" alt="What I'm working on">
