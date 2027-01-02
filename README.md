@@ -38,10 +38,12 @@ $$\theta^{\ast}_{\text{prashant}} = \arg\min_{\theta}\ \mathbb{E}_{x\sim\text{op
 ## Upstream contributions
 
 <!--UPSTREAM:START-->
-**34 merged · 13 in review · 38 repositories** <sub>(auto-updated daily)</sub>
+**33 merged · 15 in review · 38 repositories** <sub>(auto-updated daily)</sub>
 
 | | project | pull request | status | opened |
 |:-:|:--|:--|:--|:--|
+| <img src="https://github.com/apache.png?size=40" width="20" height="20" alt="apache"> | [apache/gravitino-mcp-gateway](https://github.com/apache/gravitino-mcp-gateway) <sub>★ 4</sub> | [[#60] feat(mcp): Add opt-in Code mode with sandboxed run_code tool](https://github.com/apache/gravitino-mcp-gateway/pull/93) | 🟢&nbsp;in&nbsp;review | Jan 2027 |
+| <img src="https://github.com/edulinkup-interns.png?size=40" width="20" height="20" alt="edulinkup-interns"> | [edulinkup-interns/fieldnotes](https://github.com/edulinkup-interns/fieldnotes) <sub>★ 1</sub> | [style(ui): transform website design to Neo-Brutalism (closes #1)](https://github.com/edulinkup-interns/fieldnotes/pull/2) | 🟢&nbsp;in&nbsp;review | Jan 2027 |
 | <img src="https://github.com/accordproject.png?size=40" width="20" height="20" alt="accordproject"> | [accordproject/apap](https://github.com/accordproject/apap) <sub>★ 34</sub> | [fix(templates): base64-encode WASM logic scripts in extractTemplateForDatabase](https://github.com/accordproject/apap/pull/743) | 🟢&nbsp;in&nbsp;review | Dec 2026 |
 | <img src="https://github.com/apache.png?size=40" width="20" height="20" alt="apache"> | [apache/pulsar](https://github.com/apache/pulsar) <sub>★ 15.4k</sub> | [[fix][test] Isolate per-test mocks and drain event loop in AcknowledgementsGroupingTrackerTest](https://github.com/apache/pulsar/pull/30253) | 🟢&nbsp;in&nbsp;review | Dec 2026 |
 | <img src="https://github.com/apache.png?size=40" width="20" height="20" alt="apache"> | [apache/doris-mcp-server](https://github.com/apache/doris-mcp-server) <sub>★ 364</sub> | [docs(deploy): add Claude Code plugin and systemd service recipes](https://github.com/apache/doris-mcp-server/pull/270) | 🟢&nbsp;in&nbsp;review | Dec 2026 |
@@ -50,8 +52,6 @@ $$\theta^{\ast}_{\text{prashant}} = \arg\min_{\theta}\ \mathbb{E}_{x\sim\text{op
 | <img src="https://github.com/apache.png?size=40" width="20" height="20" alt="apache"> | [apache/tvm](https://github.com/apache/tvm) <sub>★ 14k</sub> | [[Relax][ONNX] Support training_mode and bool mask in Dropout (#20934)](https://github.com/apache/tvm/pull/21350) | 🟢&nbsp;in&nbsp;review | Dec 2026 |
 | <img src="https://github.com/apache.png?size=40" width="20" height="20" alt="apache"> | [apache/opendal](https://github.com/apache/opendal) <sub>★ 5.6k</sub> | [feat(http-transports/web): add lightweight Web HTTP transport for wasm32](https://github.com/apache/opendal/pull/10346) | 🟣&nbsp;merged | Dec 2026 |
 | <img src="https://github.com/meshery.png?size=40" width="20" height="20" alt="meshery"> | [meshery/meshery](https://github.com/meshery/meshery) <sub>★ 12.8k</sub> | [fix(ui): report PatternServiceFormCore submit errors via console.error and notify](https://github.com/meshery/meshery/pull/27032) | 🟢&nbsp;in&nbsp;review | Dec 2026 |
-| <img src="https://github.com/meshery.png?size=40" width="20" height="20" alt="meshery"> | [meshery/meshery](https://github.com/meshery/meshery) <sub>★ 12.8k</sub> | [fix(ui): log notification summary errors once per state via console.error](https://github.com/meshery/meshery/pull/27031) | 🟢&nbsp;in&nbsp;review | Dec 2026 |
-| <img src="https://github.com/meshery.png?size=40" width="20" height="20" alt="meshery"> | [meshery/meshery](https://github.com/meshery/meshery) <sub>★ 12.8k</sub> | [fix(ui): report catalog filter fetch errors with console.error and notify](https://github.com/meshery/meshery/pull/27028) | 🟢&nbsp;in&nbsp;review | Dec 2026 |
 <!--UPSTREAM:END-->
 
 ## Flagship projects
@@ -146,11 +146,11 @@ Responsive food and retail delivery web app with nearby restaurant discovery, **
 <!--RECENT:START-->
 | repo | what | lang | pushed |
 |:--|:--|:--|:--|
-| [**personal-tracker**](https://github.com/prashant2007-wq/personal-tracker) |  | `JavaScript` | yesterday |
-| [**Blinq**](https://github.com/prashant2007-wq/Blinq) | Privacy-first real-time messaging, voice notes & HD WebRTC calling (Next.js 15, Redis,… | `TypeScript` | 3 days ago |
-| [**PinProof**](https://github.com/prashant2007-wq/PinProof) | Hyperlocal neighbourhood due-diligence platform with 5 live public APIs & interactive c… | `TypeScript` | 5 days ago |
-| [**orchh**](https://github.com/prashant2007-wq/orchh) |  | `Python` | 18 days ago |
-| [**Orchestrate**](https://github.com/prashant2007-wq/Orchestrate) |  | `` | 18 days ago |
+| [**Portfolio-Prashant-S-Bisht**](https://github.com/prashant2007-wq/Portfolio-Prashant-S-Bisht) |  | `TypeScript` | today |
+| [**zlip**](https://github.com/prashant2007-wq/zlip) | Deterministic 5-step AI PR Triage & Reviewer Copilot — Redis idempotency, noise-filtere… | `TypeScript` | today |
+| [**murphy-downloads**](https://github.com/prashant2007-wq/murphy-downloads) | Official macOS downloads and signed updates for Murphy. | `` | today |
+| [**personal-tracker**](https://github.com/prashant2007-wq/personal-tracker) |  | `JavaScript` | 2 days ago |
+| [**Blinq**](https://github.com/prashant2007-wq/Blinq) | Privacy-first real-time messaging, voice notes & HD WebRTC calling (Next.js 15, Redis,… | `TypeScript` | 4 days ago |
 <!--RECENT:END-->
 
 ## Contribution skyline
